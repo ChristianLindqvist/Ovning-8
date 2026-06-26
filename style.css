@@ -1,0 +1,43 @@
+/* Övergripande färg */
+.bg-coffee { 
+    background-color: #4a3728; 
+}
+
+.text-coffee { 
+    color: #4a3728; 
+}
+
+/* Knappar */
+.btn-coffee { 
+    background-color: #705335; 
+    color: white; 
+}
+
+.btn-coffee:hover { 
+    background-color: #4a3728; 
+    color: white; 
+}
+
+/* Profilbilder */
+.profile-img {
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+}
+
+/* Kantlinje */
+@media (min-width: 992px) {
+    .border-start-lg {
+        border-left: 1px solid #dee2e6 !important;
+    }
+}
+
+/* Länkar i footern */
+footer a {
+    color: #796754; 
+    text-decoration: none;
+}
+
+footer a:hover {
+    text-decoration: underline; 
+}
